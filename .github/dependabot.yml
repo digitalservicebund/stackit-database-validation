@@ -4,9 +4,6 @@ updates:
     directory: "/"
     schedule:
       interval: "weekly"
-    cooldown:
-      exclude:
-        - "digitalservicebund/*"
 
   - package-ecosystem: "github-actions"
     directory: "/"
