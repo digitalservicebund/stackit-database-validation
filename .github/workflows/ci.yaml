@@ -19,7 +19,7 @@ jobs:
           python-version-file: .python-version
 
       - name: "Install uv"
-        uses: astral-sh/setup-uv@v10.3.3 # nosemgrep: github-actions-mutable-action-tag
+        uses: astral-sh/setup-uv@v10.4.2 # nosemgrep: github-actions-mutable-action-tag
 
       - name: "Ruff check"
         run: uv run ruff check
@@ -41,7 +41,7 @@ jobs:
           python-version-file: .python-version
 
       - name: "Install uv"
-        uses: astral-sh/setup-uv@v10.3.3 # nosemgrep: github-actions-mutable-action-tag
+        uses: astral-sh/setup-uv@v10.4.2 # nosemgrep: github-actions-mutable-action-tag
 
       - name: "Pytest"
         working-directory: src
